@@ -1,0 +1,51 @@
+
+
+<?php
+
+// Definição do Array Associativo
+$estudante = [
+    "id"    => 1,
+    "ra"    => 265243,
+    "nome"  => "Epstein",
+    "curso" => "TADS"
+];
+
+// Exibição dos dados do estudante
+echo "id: "    . $estudante["id"]    . "<br>";
+echo "ra: "    . $estudante["ra"]    . "<br>";
+echo "nome: "  . $estudante["nome"]  . "<br>";
+echo "curso: " . $estudante["curso"] . "<br>";
+
+// Debug estruturado
+echo "<pre>";
+print_r($estudante);
+echo "</pre>";
+
+// Definição do Array Multidimensional (Matriz)
+$multi = [
+    [10, "aviao", 30],
+    [40, 50, "ilha"],
+    ["agua", 80, "barco"]
+];
+
+// Acessando o valor 60 (Linha 1, Coluna 2 - base zero)
+echo " Valor selecionado: " . $multi[1][2];
+echo " Valor selecionado: " .$multi[2][0];
+echo " Valor selecionado: " .$multi[0][1];
+echo " Valor selecionado: " .$multi[1][2];
+echo " Valor selecionado: " .$multi[2][2];
+?>
+
+<?php
+$bd = [ 
+  ["id"=>1,"nome"=>"Bete","curso"=>"TADS"],
+  ["id"=>2,"nome"=>"Cleide","curso"=>"TBD"],
+  ["id"=>3,"nome"=>"Beto","curso"=>"TJD"]
+]; 
+
+echo $bd[2]["nome"]; 
+echo $bd[0]["curso"]; 
+echo $bd[1]["id"]; 
+?>
+
+
